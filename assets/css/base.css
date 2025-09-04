@@ -1,0 +1,58 @@
+:root{
+    --white-color:#fff;
+    --black-color:#000;
+    --text-color:#333;
+    --border-color:#666;
+
+}
+
+*{
+    box-sizing: inherit;
+}
+
+html{
+    font-size: 62.5%;
+    line-height: 1rem;
+    font-family: Verdana,sans-serif;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: "Times New Roman", Georgia, Serif;
+}
+
+.grid{
+    width: 1200px;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+.grid__row{
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 75px;
+    margin-right: 75px;
+}
+
+.grid__col-right{
+    width: 50%;
+}
+
+.grid__col-left{
+    width: 50%;
+}
+
+h3{
+    font-family: "Playfair Display";
+}
+
+h2{
+    font-family: "Playfair Display";
+}
+
+.border-top{
+    border-top: 1px solid #eee;
+}
+
+
